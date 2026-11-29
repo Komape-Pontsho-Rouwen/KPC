@@ -60,9 +60,8 @@
           <ul>
             <li>363 Ga-Mamadila, Moletjie, Polokwane, Limpopo</li>
             <li><a href="tel:+27824397658">082 439 7658</a></li>
-            <li><a href="tel:+27614054616">061 405 4616</a></li>
             <li><a href="mailto:katzpc01@gmail.com">katzpc01@gmail.com</a></li>
-            <li><a href="https://wa.me/27614054616" target="_blank" rel="noopener">WhatsApp us</a></li>
+            <li><a href="https://wa.me/27824397658" target="_blank" rel="noopener">WhatsApp us</a></li>
           </ul>
         </div>
       </div>
@@ -77,5 +76,5 @@
 
   // Floating WhatsApp button on every page
   document.body.insertAdjacentHTML("beforeend",
-    '<a class="float-wa" href="https://wa.me/27614054616" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">WhatsApp</a>');
+    '<a class="float-wa" href="https://wa.me/27824397658" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">WhatsApp</a>');
 })();
