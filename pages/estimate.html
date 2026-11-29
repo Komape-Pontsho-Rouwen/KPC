@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Request an Estimate | Katz Plumbing &amp; Construction</title>
+  <meta name="description" content="Choose the service you need, answer a few questions and request a preliminary estimate from Katz Plumbing &amp; Construction.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/navigation.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/estimate.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-root="../" data-page="estimate">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Request an estimate</h1>
+        <p>Choose the service you need and answer a few questions. We will follow up with you by name.</p>
+      </div>
+    </section>
+
+    <section class="estimate-section">
+      <div class="container estimate">
+        <p class="estimate__notice"><strong>This is not an official quotation.</strong> An online estimate is a preliminary guide only. Our team prepares the final quotation after assessing the work.</p>
+
+        <form class="qform" id="quote-form" action="https://formspree.io/f/xzzjyynq" method="POST">
+          <input type="hidden" name="_subject" value="New quote request">
+          <input type="hidden" name="form-type" value="quote-request">
+
+          <div class="field">
+            <label for="service">Which service do you need?</label>
+            <select id="service" name="service" required>
+              <option value="" disabled selected>Choose a service</option>
+              <option value="Plumbing" data-key="plumbing">Plumbing</option><option value="Geyser Installation" data-key="geyser">Geyser Installation</option><option value="Painting" data-key="painting">Painting</option><option value="Tiling" data-key="tiling">Tiling</option><option value="Plastering" data-key="plastering">Plastering</option><option value="Building" data-key="building">Building</option>
+            </select>
+          </div>
+
+          <fieldset class="group">
+            <legend>About you</legend>
+            <div class="row row--names">
+              <div class="field"><label for="title">Title</label>
+                <select id="title" name="title" required autocomplete="honorific-prefix"><option value="" disabled selected>Select</option><option>Mr</option><option>Mrs</option><option>Miss</option><option>Ms</option><option>Dr</option><option>Prefer not to say</option></select></div>
+              <div class="field"><label for="first-name">First name</label><input id="first-name" name="first_name" type="text" required autocomplete="given-name"></div>
+              <div class="field"><label for="last-name">Last name</label><input id="last-name" name="last_name" type="text" required autocomplete="family-name"></div>
+            </div>
+            <div class="row row--two">
+              <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" required autocomplete="tel"></div>
+              <div class="field"><label for="email">Email (optional)</label><input id="email" name="email" type="email" autocomplete="email"></div>
+            </div>
+          </fieldset>
+
+          <fieldset class="group">
+            <legend>About the job</legend>
+            <div class="field"><label for="location">Location of the work</label><input id="location" name="location" type="text" required placeholder="Town or suburb"></div>
+            <p class="hint" id="job-hint">Choose a service above to see the questions for that job.</p>
+        <fieldset class="job" data-service="plumbing" hidden disabled>
+          <div class="field"><label for="plumbing-issue">What needs fixing or installing?</label><select id="plumbing-issue" name="plumbing_issue" required><option value="" disabled selected>Choose…</option><option>Leak or repair</option><option>New installation</option><option>Blocked drain or sewer</option><option>Maintenance</option><option>Something else</option></select></div>
+          <div class="field"><label for="plumbing-where">Where in the property?</label><select id="plumbing-where" name="plumbing_where" required><option value="" disabled selected>Choose…</option><option>Kitchen</option><option>Bathroom</option><option>Toilet</option><option>Outside</option><option>Whole property</option><option>Not sure</option></select></div>
+          <div class="field"><label for="plumbing-urgency">How urgent is it?</label><select id="plumbing-urgency" name="plumbing_urgency" required><option value="" disabled selected>Choose…</option><option>Emergency (today)</option><option>This week</option><option>Flexible</option></select></div>
+        </fieldset>
+        <fieldset class="job" data-service="geyser" hidden disabled>
+          <div class="field"><label for="geyser-job">What do you need?</label><select id="geyser-job" name="geyser_job" required><option value="" disabled selected>Choose…</option><option>Replace the old geyser</option><option>Repair the existing geyser</option><option>New installation (new house or first geyser)</option></select></div>
+          <div class="field"><label for="geyser-type">Electric or solar?</label><select id="geyser-type" name="geyser_type" required><option value="" disabled selected>Choose…</option><option>Electric</option><option>Solar</option><option>Not sure</option></select></div>
+          <div class="field"><label for="geyser-size">Current geyser size, if known</label><input id="geyser-size" name="geyser_size" type="text" placeholder="e.g. 150 litres"></div>
+        </fieldset>
+        <fieldset class="job" data-service="painting" hidden disabled>
+          <div class="field"><label for="painting-area">Interior or exterior?</label><select id="painting-area" name="painting_area" required><option value="" disabled selected>Choose…</option><option>Interior</option><option>Exterior</option><option>Both</option></select></div>
+          <div class="field"><label for="painting-size">Number of rooms or walls</label><input id="painting-size" name="painting_size" type="text" placeholder="e.g. 3 rooms"></div>
+          <div class="field"><label for="painting-plastered">Already plastered?</label><select id="painting-plastered" name="painting_plastered" required><option value="" disabled selected>Choose…</option><option>Yes</option><option>No (painting directly on bricks)</option><option>Not sure</option></select></div>
+        </fieldset>
+        <fieldset class="job" data-service="tiling" hidden disabled>
+          <div class="field"><label for="tiling-where">Wall or floor tiles?</label><select id="tiling-where" name="tiling_where" required><option value="" disabled selected>Choose…</option><option>Wall</option><option>Floor</option><option>Both</option></select></div>
+          <div class="field"><label for="tiling-area_m2">Area in m²</label><input id="tiling-area_m2" name="tiling_area_m2" type="number" min="0" placeholder="e.g. 20"></div>
+          <div class="field"><label for="tiling-supply">Tiles supplied, or do you need them?</label><select id="tiling-supply" name="tiling_supply" required><option value="" disabled selected>Choose…</option><option>I have the tiles</option><option>I need them supplied</option><option>Not sure</option></select></div>
+        </fieldset>
+        <fieldset class="job" data-service="plastering" hidden disabled>
+          <div class="field"><label for="plastering-area">Interior or exterior?</label><select id="plastering-area" name="plastering_area" required><option value="" disabled selected>Choose…</option><option>Interior</option><option>Exterior</option><option>Both</option></select></div>
+          <div class="field"><label for="plastering-wall_area_m2">Wall area in m²</label><input id="plastering-wall_area_m2" name="plastering_wall_area_m2" type="number" min="0" placeholder="e.g. 40"></div>
+          <div class="field"><label for="plastering-job">New wall or repair?</label><select id="plastering-job" name="plastering_job" required><option value="" disabled selected>Choose…</option><option>New wall (never plastered or painted)</option><option>Repair (old plaster removed and redone)</option><option>Both</option></select></div>
+        </fieldset>
+        <fieldset class="job" data-service="building" hidden disabled>
+          <div class="field"><label for="building-type">Extension, new build or renovation?</label><select id="building-type" name="building_type" required><option value="" disabled selected>Choose…</option><option>Extension</option><option>New build</option><option>Renovation</option><option>Something else</option></select></div>
+          <div class="field"><label for="building-size">Approximate size</label><input id="building-size" name="building_size" type="text" placeholder="e.g. 60 m²"></div>
+          <div class="field"><label for="building-plans">Do you have building plans (drawings)?</label><select id="building-plans" name="building_plans" required><option value="" disabled selected>Choose…</option><option>Yes</option><option>No</option><option>In progress</option></select></div>
+        </fieldset>
+            <div class="field"><label for="notes">Anything else we should know? (optional)</label><textarea id="notes" name="notes" rows="4"></textarea></div>
+          </fieldset>
+
+          <button class="btn btn--primary" type="submit">Send quote request</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../js/components.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/estimate.js"></script>
+</body>
+</html>
