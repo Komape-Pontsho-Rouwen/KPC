@@ -4,6 +4,9 @@
   const current = document.body.dataset.page || "";
   const page = (file) => `${root}pages/${file}`;
 
+  // The business phone number. Every "Call Us Now" button on the site uses this one value.
+  const PHONE = { tel: "tel:+27614054616", display: "061 405 4616" };
+
   const links = [
     { id: "home", label: "Home", href: `${root}index.html` },
     { id: "about", label: "About Us", href: page("about.html") },
@@ -69,12 +72,41 @@
     </div>
   </footer>`;
 
+  const compact = `
+  <footer class="footer-bar">
+    <div class="container footer-bar__inner">
+      <p class="footer-bar__tagline">Your trusted construction partner</p>
+      <ul>
+        <li><a href="tel:+27824387658">082 439 7658</a></li>
+        <li><a href="mailto:katzpc01@gmail.com">katzpc01@gmail.com</a></li>
+        <li>Moletjie, Polokwane, Limpopo</li>
+      </ul>
+      <a class="btn btn--primary" href="https://wa.me/27824397658" target="_blank" rel="noopener">Chat on WhatsApp</a>
+    </div>
+  </footer>`;
+
+  // Shared "Call Us Now" band. Add <div id="site-cta"></div> at the end of <main> on any page that should show it.
+  const cta = `
+  <section class="cta">
+    <div class="container cta__inner">
+      <div>
+        <h2>Ready to talk about your project?</h2>
+        <p>Call us on ${PHONE.display} to discuss the plumbing or construction work you need.</p>
+      </div>
+      <a class="btn btn--primary" href="${PHONE.tel}">Call Us Now</a>
+    </div>
+  </section>`;
+
   const h = document.getElementById("site-header");
   const f = document.getElementById("site-footer");
+  const c = document.getElementById("site-cta");
+  if (c) c.innerHTML = cta;
+  // Any other Call Us Now button (for example in the hero) is marked data-call and gets the same number.
+  document.querySelectorAll("[data-call]").forEach((a) => { a.href = PHONE.tel; });
   if (h) h.innerHTML = header;
-  if (f) f.innerHTML = footer;
+  if (f) f.innerHTML = document.body.dataset.footer === "compact" ? compact : footer;
 
   // Floating WhatsApp button on every page
   document.body.insertAdjacentHTML("beforeend",
-    '<a class="float-wa" href="https://wa.me/27824397658" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">WhatsApp</a>');
+    '<a class="float-wa" href="https://wa.me/27824387658" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">WhatsApp</a>');
 })();
