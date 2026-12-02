@@ -4,6 +4,7 @@
 .estimate-section { background: #faf8f4; border-bottom: 1px solid #ebe7de; padding: clamp(2.5rem, 5vw, 4rem) 0 clamp(3rem, 6vw, 5rem); }
 .estimate { max-width: 52rem; }
 
+.estimate__notice[hidden] { display: none; }
 .estimate__notice { max-width: none; margin: 0 0 1.5rem; padding: .9rem 1.1rem; background: #fff; border: 1px solid #e3e7ee; border-left: 4px solid var(--orange, #f5892a); border-radius: 8px; font-size: .95rem; color: #3b475a; }
 
 .qform { background: var(--white, #fff); border: 1px solid #e3e7ee; border-radius: 14px; padding: clamp(1.25rem, 4vw, 2.25rem); box-shadow: 0 2px 6px rgba(10, 31, 75, .05), 0 10px 24px rgba(10, 31, 75, .06); }
@@ -34,4 +35,46 @@
 @media (max-width: 700px) {
   .row--names, .row--two { grid-template-columns: 1fr; }
   .qform .btn { width: 100%; }
+}
+
+/* ---------- Estimate shown to the customer after they submit ---------- */
+.result { box-sizing: border-box; background: var(--white, #fff); border: 1px solid #e3e7ee; border-radius: 14px; padding: clamp(1.25rem, 4vw, 2.25rem); box-shadow: 0 2px 6px rgba(10, 31, 75, .05), 0 10px 24px rgba(10, 31, 75, .06); }
+.result[hidden], .qform[hidden] { display: none; }
+.result:focus { outline: none; }
+.result__demo { max-width: none; margin: 0 0 1.25rem; padding: .75rem 1rem; background: #fff4e5; border: 1px solid #f5c98a; border-radius: 8px; font-weight: 600; font-size: .95rem; color: #7a4300; }
+.result__greet { margin: 0 0 .25rem; font-size: 1.1rem; color: #3b475a; }
+.result h2 { margin: 0 0 .25rem; font-size: clamp(1.6rem, 3.5vw, 2rem); }
+.result__ref { margin: 0 0 1.25rem; font-size: .95rem; color: #5a6778; }
+.result__price { display: flex; flex-direction: column; gap: .35rem; margin: 0 0 1.25rem; padding: 1.25rem 1.5rem; background: var(--navy, #0a1f4b); border-radius: 12px; color: #fff; }
+.result__label { font-family: var(--font-head, "Poppins", Arial, sans-serif); font-weight: 600; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--orange, #f5892a); }
+.result__price strong { font-family: var(--font-head, "Poppins", Arial, sans-serif); font-size: clamp(1.6rem, 4vw, 2.2rem); line-height: 1.2; }
+.result__price .result__assess { font-size: 1.3rem; }
+.result__price small { color: #d5deea; font-size: .95rem; }
+.result__notes { margin: 0 0 1.25rem; padding-left: 1.2rem; color: #3b475a; }
+.result__notes li { margin-bottom: .4rem; }
+.result h3 { margin: 1.5rem 0 .75rem; font-size: 1.15rem; }
+.result__summary { display: grid; grid-template-columns: minmax(8rem, 14rem) 1fr; gap: .5rem 1.25rem; margin: 0 0 1.5rem; }
+.result__summary dt { font-weight: 600; color: var(--navy, #0a1f4b); }
+.result__summary dd { margin: 0; color: #3b475a; overflow-wrap: anywhere; }
+.result__disclaimer { max-width: none; margin: 0 0 1rem; padding: .9rem 1.1rem; background: #faf8f4; border-left: 4px solid var(--orange, #f5892a); border-radius: 8px; font-size: .95rem; color: #3b475a; }
+.result__status { max-width: none; margin: 0 0 1.5rem; font-weight: 600; }
+.result__status--ok { color: #1d6b3a; }
+.result__status--warn { color: #9a3412; }
+.result__actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn-outline { padding: .75rem 1.1rem; font: 700 .95rem var(--font-head, "Poppins", Arial, sans-serif); color: var(--navy, #0a1f4b); background: #fff; border: 2px solid var(--navy, #0a1f4b); border-radius: 8px; cursor: pointer; }
+.btn-outline:hover { border-color: var(--orange, #f5892a); }
+
+@media (max-width: 700px) {
+  .result__summary { grid-template-columns: 1fr; gap: 0; }
+  .result__summary dd { margin-bottom: .6rem; }
+  .result__actions .btn, .result__actions .btn-outline { flex: 1 1 100%; text-align: center; }
+}
+
+/* Printing or saving as PDF: only the estimate */
+@media print {
+  #site-header, #site-footer, .page-hero, .estimate__notice, .qform, .result__actions, .float-wa { display: none !important; }
+  .estimate-section { padding: 0; background: #fff; border: 0; }
+  .result { box-shadow: none; border: 0; padding: 0; }
+  .result__price { background: #fff; color: #000; border: 2px solid #000; }
+  .result__price small, .result__label { color: #000; }
 }

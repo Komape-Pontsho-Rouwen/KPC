@@ -70,22 +70,22 @@
         </fieldset>
         <fieldset class="job" data-service="painting" hidden disabled>
           <div class="field"><label for="painting-area">Interior or exterior?</label><select id="painting-area" name="painting_area" required><option value="" disabled selected>Choose…</option><option>Interior</option><option>Exterior</option><option>Both</option></select></div>
-          <div class="field"><label for="painting-size">Number of rooms or walls</label><input id="painting-size" name="painting_size" type="text" placeholder="e.g. 3 rooms"></div>
+          <div class="field"><label for="painting-size">Number of rooms</label><input id="painting-size" name="painting_size" type="number" min="1" required placeholder="e.g. 3"></div>
           <div class="field"><label for="painting-plastered">Already plastered?</label><select id="painting-plastered" name="painting_plastered" required><option value="" disabled selected>Choose…</option><option>Yes</option><option>No (painting directly on bricks)</option><option>Not sure</option></select></div>
         </fieldset>
         <fieldset class="job" data-service="tiling" hidden disabled>
           <div class="field"><label for="tiling-where">Wall or floor tiles?</label><select id="tiling-where" name="tiling_where" required><option value="" disabled selected>Choose…</option><option>Wall</option><option>Floor</option><option>Both</option></select></div>
-          <div class="field"><label for="tiling-area_m2">Area in m²</label><input id="tiling-area_m2" name="tiling_area_m2" type="number" min="0" placeholder="e.g. 20"></div>
+          <div class="field"><label for="tiling-area_m2">Area in m²</label><input id="tiling-area_m2" name="tiling_area_m2" type="number" min="1" step="any" required placeholder="e.g. 20"></div>
           <div class="field"><label for="tiling-supply">Tiles supplied, or do you need them?</label><select id="tiling-supply" name="tiling_supply" required><option value="" disabled selected>Choose…</option><option>I have the tiles</option><option>I need them supplied</option><option>Not sure</option></select></div>
         </fieldset>
         <fieldset class="job" data-service="plastering" hidden disabled>
           <div class="field"><label for="plastering-area">Interior or exterior?</label><select id="plastering-area" name="plastering_area" required><option value="" disabled selected>Choose…</option><option>Interior</option><option>Exterior</option><option>Both</option></select></div>
-          <div class="field"><label for="plastering-wall_area_m2">Wall area in m²</label><input id="plastering-wall_area_m2" name="plastering_wall_area_m2" type="number" min="0" placeholder="e.g. 40"></div>
+          <div class="field"><label for="plastering-wall_area_m2">Wall area in m²</label><input id="plastering-wall_area_m2" name="plastering_wall_area_m2" type="number" min="1" step="any" required placeholder="e.g. 40"></div>
           <div class="field"><label for="plastering-job">New wall or repair?</label><select id="plastering-job" name="plastering_job" required><option value="" disabled selected>Choose…</option><option>New wall (never plastered or painted)</option><option>Repair (old plaster removed and redone)</option><option>Both</option></select></div>
         </fieldset>
         <fieldset class="job" data-service="building" hidden disabled>
           <div class="field"><label for="building-type">Extension, new build or renovation?</label><select id="building-type" name="building_type" required><option value="" disabled selected>Choose…</option><option>Extension</option><option>New build</option><option>Renovation</option><option>Something else</option></select></div>
-          <div class="field"><label for="building-size">Approximate size</label><input id="building-size" name="building_size" type="text" placeholder="e.g. 60 m²"></div>
+          <div class="field"><label for="building-size">Approximate size in m²</label><input id="building-size" name="building_size" type="number" min="1" step="any" required placeholder="e.g. 60"></div>
           <div class="field"><label for="building-plans">Do you have building plans (drawings)?</label><select id="building-plans" name="building_plans" required><option value="" disabled selected>Choose…</option><option>Yes</option><option>No</option><option>In progress</option></select></div>
         </fieldset>
             <div class="field"><label for="notes">Anything else we should know? (optional)</label><textarea id="notes" name="notes" rows="4"></textarea></div>
@@ -93,12 +93,15 @@
 
           <button class="btn btn--primary" type="submit">Send quote request</button>
         </form>
+
+        <section class="result" id="estimate-result" tabindex="-1" aria-live="polite" hidden></section>
       </div>
     </section>
   </main>
   <div id="site-footer"></div>
   <script src="../js/components.js"></script>
   <script src="../js/navigation.js"></script>
+  <script src="../js/pricing.js"></script>
   <script src="../js/estimate.js"></script>
 </body>
 </html>
