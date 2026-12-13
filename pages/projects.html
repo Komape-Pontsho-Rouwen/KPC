@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plumbing Projects | Katz Plumbing &amp; Construction</title>
+  <meta name="description" content="Plumbing work by Katz Plumbing &amp; Construction: solar geysers, toilets, showers, basins, baths, sinks, bowls and drains in Polokwane, Limpopo.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Open+Sans:wght@400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/navigation.css">
+  <link rel="stylesheet" href="../css/pages.css">
+  <link rel="stylesheet" href="../css/projects.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body data-root="../" data-page="projects">
+  <div id="site-header"></div>
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1>Our plumbing work</h1>
+        <p>Solar geysers, toilets, showers, basins, baths, sinks, bowls and drains.</p>
+      </div>
+    </section>
+
+    <!-- Plumbing: the main gallery. The bottom fades out with a View more button that opens all plumbing photos.
+         To change a photo, edit the file name in its <figure> line. -->
+    <section class="section projects-plumbing" id="plumbing">
+      <div class="container">
+        <div class="gallery-wrap">
+          <div class="gallery">
+            <figure><img src="../images/bath.jpeg" alt="Plumbing work by Katz Plumbing &amp; Construction" fetchpriority="high" decoding="async"></figure>
+            <figure><img src="../images/sink.jpeg" alt="Plumbing work by Katz Plumbing &amp; Construction" loading="lazy" decoding="async"></figure>
+            <figure><img src="../images/bathroom_2.jpeg" alt="Plumbing work by Katz Plumbing &amp; Construction" loading="lazy" decoding="async"></figure>
+            <figure><img src="../images/geysor_3.jpeg" alt="Plumbing work by Katz Plumbing &amp; Construction" loading="lazy" decoding="async"></figure>
+            <figure><img src="../images/sink_2.jpeg" alt="Plumbing work by Katz Plumbing &amp; Construction" loading="lazy" decoding="async"></figure>
+            <figure><img src="../images/sink_3.jpeg" alt="Plumbing work by Katz Plumbing &amp; Construction" loading="lazy" decoding="async"></figure>
+          </div>
+          <div class="gallery-fade" aria-hidden="true"></div>
+          <button type="button" class="btn btn--dark gallery-more" data-gallery="plumbing" data-title="Plumbing">View more</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Browse by service: clicking a tile opens that service's photos -->
+    <section class="section section--tint projects-other" id="browse">
+      <div class="container">
+        <div class="section__head">
+          <h2>Browse our work by service</h2>
+          <p>Choose a service to see more of our photos.</p>
+        </div>
+        <div class="cat-grid">
+          <button type="button" class="cat" data-gallery="plumbing" data-title="Plumbing"><img src="../images/sink_3.jpeg" alt="" loading="lazy" decoding="async"><span>Plumbing</span></button>
+          <button type="button" class="cat" data-gallery="building" data-title="Building"><img src="../images/building_3.jpeg" alt="" loading="lazy" decoding="async"><span>Building</span></button>
+          <button type="button" class="cat" data-gallery="plastering" data-title="Plastering"><img src="../images/plastering.jpeg" alt="" loading="lazy" decoding="async"><span>Plastering</span></button>
+          <button type="button" class="cat" data-gallery="painting" data-title="Painting"><img src="../images/building_5.jpeg" alt="" loading="lazy" decoding="async"><span>Painting</span></button>
+          <button type="button" class="cat" data-gallery="tiling" data-title="Tiling"><img src="../images/bathroom.jpeg" alt="" loading="lazy" decoding="async"><span>Tiling</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photos for each service. They only load when that service is opened.
+         To add a photo, copy one <li> line and change the file name and description.
+         A file that is missing is skipped automatically. -->
+    <ul hidden id="photos-plumbing">
+      <li data-src="../images/bath.jpeg" data-alt="Plumbing work by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/sink.jpeg" data-alt="Plumbing work by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/bathroom_2.jpeg" data-alt="Plumbing work by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/geysor_3.jpeg" data-alt="Plumbing work by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/sink_2.jpeg" data-alt="Plumbing work by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/sink_3.jpeg" data-alt="Plumbing work by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/geysor.jpeg" data-alt="Plumbing work by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/bath_2.jpeg" data-alt="Plumbing work by Katz Plumbing &amp; Construction"></li>
+    </ul>
+    <ul hidden id="photos-building">
+      <li data-src="../images/building_3.jpeg" data-alt="Building project by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/building_2.jpeg" data-alt="Building project"></li>
+      <li data-src="../images/building.jpeg" data-alt="Building project"></li>
+    </ul>
+    <ul hidden id="photos-plastering">
+      <li data-src="../images/plastering.jpeg" data-alt="Plastering by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/building_4.jpeg" data-alt="Plastered building"></li>
+    </ul>
+    <ul hidden id="photos-painting">
+      <li data-src="../images/building_5.jpeg" data-alt="Painting by Katz Plumbing &amp; Construction"></li>
+      <li data-src="../images/house_2.jpeg" data-alt="Painted house"></li>
+    </ul>
+    <ul hidden id="photos-tiling">
+      <li data-src="../images/bathroom.jpeg" data-alt="Tiling by Katz Plumbing &amp; Construction"></li>
+    </ul>
+  </main>
+
+  <dialog class="gdialog" id="gallery-dialog" aria-labelledby="gdialog-title">
+    <div class="gdialog__box">
+      <div class="gdialog__head">
+        <h3 class="gdialog__title" id="gdialog-title"></h3>
+        <button type="button" class="gdialog__close" aria-label="Close gallery">&times;</button>
+      </div>
+      <div class="gdialog__grid"></div>
+    </div>
+  </dialog>
+
+  <div id="site-footer"></div>
+  <script src="../js/components.js"></script>
+  <script src="../js/navigation.js"></script>
+  <script src="../js/projects.js"></script>
+</body>
+</html>
