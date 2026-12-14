@@ -5,7 +5,7 @@
   const page = (file) => `${root}pages/${file}`;
 
   // The business phone number. Every "Call Us Now" button on the site uses this one value.
-  const PHONE = { tel: "tel:+27824397658", display: "073 1071 485" };
+  const PHONE = { tel: "tel:+27731071485", display: "073 1071 485" };
 
   const links = [
     { id: "home", label: "Home", href: `${root}index.html` },
