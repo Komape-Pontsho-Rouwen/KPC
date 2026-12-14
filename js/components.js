@@ -62,7 +62,7 @@
           <ul>
             <li>363 Ga-Mamadila, Moletjie, Polokwane, Limpopo</li>
             <li><a href="tel:+27731071485">0731071485</a></li>
-            <li><a href="mailto:katzpc@gmail.com">katzpc@gmail.com</a></li>
+            <li><a href="mailto:katzpc@gmail.com">katzpc01@gmail.com</a></li>
             <li><a href="https://wa.me/27731071485" target="_blank" rel="noopener">WhatsApp us</a></li>
           </ul>
         </div>
@@ -77,7 +77,7 @@
       <p class="footer-bar__tagline">Your trusted construction partner</p>
       <ul>
         <li><a href="tel:+27731071485">073 107 1485</a></li>
-        <li><a href="mailto:katzpc@gmail.com">katzpc@gmail.com</a></li>
+        <li><a href="mailto:katzpc@gmail.com">katzpc01@gmail.com</a></li>
         <li>Moletjie, Polokwane, Limpopo</li>
       </ul>
       <a class="btn btn--primary" href="https://wa.me/+27731071485" target="_blank" rel="noopener">Chat on WhatsApp</a>
